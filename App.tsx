@@ -1,11 +1,18 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+
+import React from 'react';
+import { StyleSheet, View, StatusBar } from 'react-native';
+
+import UserInfo from './src/components/molecules/UserInfo';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
+      <StatusBar barStyle="dark-content" />
+
+      <UserInfo
+        name="Sadek Hossen"
+        email="sadekbranding@gmail.com"
+      />
     </View>
   );
 }
@@ -13,8 +20,8 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
+    backgroundColor: '#F4F4F4',
+    paddingHorizontal: 24,
+    paddingTop: 65,
   },
 });
