@@ -1,9 +1,8 @@
-
 import React from 'react';
 import { View, StyleSheet } from 'react-native';
-
 import Avatar from '../atoms/Avatar';
 import TextLabel from '../atoms/TextLabel';
+import NotificationButton from './NotificationButton';
 
 interface Props {
   name: string;
@@ -19,6 +18,8 @@ export default function UserInfo({ name, email }: Props) {
         <TextLabel text={name} />
         <TextLabel text={email} secondary />
       </View>
+
+      <NotificationButton />
     </View>
   );
 }
